@@ -1,36 +1,114 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Instagram Stories - Mobile Demo
+
+A simplified version of the Instagram Stories feature built with Next.js, TypeScript, and Tailwind CSS. This application focuses on mobile-first design and provides a smooth story viewing experience.
+
+## Features
+
+✅ **Mobile-First Design**: Optimized for mobile devices with responsive design  
+✅ **Horizontal Story List**: Scrollable list of stories with Instagram-like UI  
+✅ **Story Viewer**: Full-screen story viewing experience  
+✅ **Auto-Advance**: Stories automatically advance after 5 seconds  
+✅ **Manual Navigation**: Tap left/right sides or swipe to navigate  
+✅ **Progress Indicators**: Visual progress bars for each story  
+✅ **Loading States**: Proper loading indicators and states  
+✅ **Keyboard Support**: Arrow keys, spacebar, and escape key navigation  
+✅ **Touch Gestures**: Swipe left/right for navigation  
+✅ **External Data**: Stories loaded from JSON file  
+✅ **No External Libraries**: Core functionality built without external dependencies  
 
 ## Getting Started
 
-First, run the development server:
-
+1. **Install dependencies:**
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. **Run the development server:**
+```bash
+npm run dev
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. **Open your browser:**
+Navigate to [http://localhost:3000](http://localhost:3000)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## How to Use
 
-## Learn More
+### Desktop (for testing)
+- **Arrow Keys**: Left/Right to navigate between stories
+- **Spacebar**: Advance to next story
+- **Escape**: Close story viewer
+- **Mouse**: Click left/right sides of story to navigate
 
-To learn more about Next.js, take a look at the following resources:
+### Mobile (primary experience)
+- **Tap**: Tap on any story from the horizontal list to start viewing
+- **Swipe**: Swipe left/right to navigate between stories
+- **Tap Navigation**: Tap left side (1/3 of screen) for previous, right side (2/3 of screen) for next
+- **Auto-Advance**: Stories automatically advance after 5 seconds
+- **Close**: Tap the X button to close story viewer
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+my-app/
+├── app/
+│   ├── globals.css          # Global styles and custom classes
+│   ├── layout.tsx           # Root layout with mobile viewport settings
+│   └── page.tsx             # Main page component
+├── components/
+│   ├── StoryList.tsx        # Horizontal scrollable story list
+│   └── StoryViewer.tsx      # Full-screen story viewer
+│   └── CreateStoryForm.tsx      # Create Story 
+├── types/
+│   └── story.ts             # TypeScript interface for Story
+├── utils/
+│   └── imageHelper.ts         # for image handling
+│   └── storyHelper.ts         # Helper functions for story
+├── public/
+│   └── stories.json         # Sample story data
+└── package.json
+```
 
-## Deploy on Vercel
+## Story Data Format
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Stories are loaded from `public/stories.json` with the following structure:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```json
+{
+  "id": 1,
+  "username": "john_doe",
+  "profileImage": "https://example.com/profile.jpg",
+  "image": "https://example.com/story.jpg",
+  "timestamp": "2h",
+  "createdAt":38322,
+  "expireyAt":38322
+}
+```
+
+## Technical Implementation
+
+- **Framework**: Next.js 15.5.4 with App Router
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Images**: Next.js Image component with optimization
+- **State Management**: React hooks (useState, useEffect)
+- **Touch Handling**: Custom touch event handlers for swipe gestures
+- **Auto-advance**: setInterval-based timer with progress tracking
+- **Mobile Optimization**: Viewport meta tags, safe area handling, and touch-friendly UI
+
+## Browser Support
+
+- Modern mobile browsers (iOS Safari, Chrome Mobile, etc.)
+- Desktop browsers for testing
+- Touch and mouse input support
+- Keyboard navigation support
+
+## Development Notes
+
+This project was built specifically for mobile devices but includes desktop support for development and testing. The design prioritizes touch interactions and mobile-first responsive design principles.
+
+The implementation focuses on:
+- Smooth animations and transitions
+- Proper loading states
+- Intuitive navigation patterns
+- Performance optimization for mobile devices
+- Clean, maintainable code structure

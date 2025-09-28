@@ -1,0 +1,110 @@
+[
+	{
+		"id": 1,
+		"username": "alex_photographer",
+		"profileImage": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face",
+		"image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=600&fit=crop",
+		"timestamp": "2h",
+		"createdAt": 1759036000000,
+		"expiresAt": 1759122400000
+	},
+	{
+		"id": 2,
+		"username": "alex_photographer",
+		"profileImage": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face",
+		"image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=400&h=600&fit=crop",
+		"timestamp": "1h",
+		"createdAt": 1759039600000,
+		"expiresAt": 1759126000000
+	},
+	{
+		"id": 3,
+		"username": "alex_photographer",
+		"profileImage": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face",
+		"image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=600&fit=crop",
+		"timestamp": "30m",
+		"createdAt": 1759041400000,
+		"expiresAt": 1759127800000
+	},
+	{
+		"id": 4,
+		"username": "emma_travels",
+		"profileImage": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face",
+		"image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400&h=600&fit=crop",
+		"timestamp": "4h",
+		"createdAt": 1759028800000,
+		"expiresAt": 1759115200000
+	},
+	{
+		"id": 5,
+		"username": "emma_travels",
+		"profileImage": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face",
+		"image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&h=600&fit=crop",
+		"timestamp": "3h",
+		"createdAt": 1759032400000,
+		"expiresAt": 1759118800000
+	},
+	{
+		"id": 6,
+		"username": "mike_fitness",
+		"profileImage": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
+		"image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=600&fit=crop",
+		"timestamp": "6h",
+		"createdAt": 1759021600000,
+		"expiresAt": 1759108000000
+	},
+	{
+		"id": 7,
+		"username": "mike_fitness",
+		"profileImage": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
+		"image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&h=600&fit=crop",
+		"timestamp": "5h",
+		"createdAt": 1759025200000,
+		"expiresAt": 1759111600000
+	},
+	{
+		"id": 8,
+		"username": "sarah_foodie",
+		"profileImage": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face",
+		"image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=400&h=600&fit=crop",
+		"timestamp": "8h",
+		"createdAt": 1759014400000,
+		"expiresAt": 1759100800000
+	},
+	{
+		"id": 9,
+		"username": "sarah_foodie",
+		"profileImage": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face",
+		"image": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=400&h=600&fit=crop",
+		"timestamp": "7h",
+		"createdAt": 1759018000000,
+		"expiresAt": 1759104400000
+	},
+	{
+		"id": 10,
+		"username": "david_art",
+		"profileImage": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&h=150&fit=crop&crop=face",
+		"image": "https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=400&h=600&fit=crop",
+		"timestamp": "12h",
+		"createdAt": 1759000000000,
+		"expiresAt": 1759086400000
+	},
+	{
+		"id": 11,
+		"username": "lisa_yoga",
+		"profileImage": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop&crop=face",
+		"image": "https://images.unsplash.com/photo-1506629905825-b19c4a46297e?w=400&h=600&fit=crop",
+		"timestamp": "15h",
+		"createdAt": 1758989200000,
+		"expiresAt": 1759075600000
+	},
+	{
+		"id": 12,
+		"username": "lisa_yoga",
+		"profileImage": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop&crop=face",
+		"image": "https://images.unsplash.com/photo-1588286840104-8957b019727f?w=400&h=600&fit=crop",
+		"timestamp": "14h",
+		"createdAt": 1758992800000,
+		"expiresAt": 1759079200000
+	}
+]
